@@ -1,1 +1,4 @@
-branch ver.1.0 commit:push 測試
+branch ver.1.0 commit:push
+12312
+12321312
+123123
